@@ -1,0 +1,906 @@
+id,status,output_text,message,duration_ms
+vi2en_VE_0037,ok,Can you explain it slower please?,,581
+vi2en_VE_0046,ok,Which room are you in so I can check?,,464
+vi2en_VE_0247,ok,How long until the drink is ready?,,398
+vi2en_VE_0371,ok,"The deadline is Friday, right?",,406
+vi2en_VE_0588,ok,Do you need more wire?,,320
+vi2en_VE_0589,ok,We will go after dinner.,,344
+vi2en_VE_0613,ok,There is a blue sign right in front of the door.,,504
+vi2en_VE_0717,ok,I want to rent a bicycle for about two hours.,,502
+vi2en_VE_0928,ok,If we are delayed further will the presentation be affected?,,554
+vi2en_VE_0980,ok,Do you need a basic machine or a professional one?,,511
+vi2en_VE_1131,ok,I was planning to go to the island this morning but looking at the sky like this I'm a bit worried the boat might be delayed.,,1102
+vi2en_VE_1143,ok,I bought these headphones two days ago but the left side doesn't have sound.,,720
+vi2en_VE_1679,ok,Do you still have the warranty card?,,382
+vi2en_VE_1805,ok,I want to withdraw money using an international card.,,493
+vi2en_VE_1814,ok,I need the order before noon tomorrow?,,406
+vi2en_VE_1926,ok,There is a small family restaurant with quite easy-to-eat food.,,635
+vi2en_VE_2035,ok,Can I buy the medical tape here?,,407
+vi2en_VE_2091,ok,See you again.,,308
+vi2en_VE_2272,ok,Does the price include the mold?,,389
+vi2en_VE_2289,ok,Please take it down to the first-floor trash room.,,515
+vi2en_VE_2408,ok,I am standing right under that sea.,,407
+vi2en_VE_2437,ok,What color clothes are you wearing and who are you with?,,537
+vi2en_VE_2657,ok,I left the hotel at eight o'clock.,,424
+vi2en_VE_2732,ok,Please take her to the stairs on the left.,,455
+vi2en_VE_2920,ok,The counter on the right will print the card for you.,,525
+vi2en_VE_2952,ok,Thank you for your support.,,328
+vi2en_VE_2958,ok,Please try the sound a little bit.,,404
+vi2en_VE_2963,ok,I'll sit down for about half an hour.,,469
+vi2en_VE_3026,ok,Please wait for me a moment.,,364
+vi2en_VE_3031,ok,I'm sending the meeting link again.,,429
+vi2en_VE_3103,ok,So I send the information to whom?,,399
+vi2en_VE_3224,ok,Is this your first time at this event?,,422
+vi2en_VE_3338,ok,But the doctor will choose after the examination.,,456
+vi2en_VE_3393,ok,How long does it take for the invoice to be sent?,,509
+vi2en_VE_3410,ok,"The main lobby is on the ground floor, right?",,515
+vi2en_VE_3839,ok,I need network capacity for video calls and viewing maps.,,587
+vi2en_VE_3937,ok,Please check the tax code for me.,,406
+vi2en_VE_4118,ok,I made a reservation but I arrived earlier than expected.,,534
+vi2en_VE_4318,ok,That's from seven to nine in the evening.,,473
+vi2en_VE_4326,ok,I see my shoulder is a bit stiff.,,436
+vi2en_VE_4513,ok,Do you drink at the cafe or take it with you?,,508
+vi2en_VE_4762,ok,What are the main evaluation criteria?,,407
+vi2en_VE_5093,ok,Have you taken any medicine yet?,,386
+vi2en_VE_5204,ok,I can fill it in right away.,,373
+vi2en_VE_5433,ok,Which station should I get off at to go back?,,495
+vi2en_VE_5439,ok,I will send it before three o'clock.,,450
+vi2en_VE_5468,ok,Don't add sugar for me please.,,420
+vi2en_VE_5753,ok,The technical support needs to be clearer about the response time for serious errors.,,778
+vi2en_VE_5754,ok,Are you free this weekend?,,352
+vi2en_VE_5821,ok,Do you need a separate package for each item?,,486
+vi2en_VE_5865,ok,When is the first batch delivery?,,385
+vi2en_VE_5918,ok,Let me wait a little longer.,,378
+vi2en_VE_6000,ok,How long have you been using it?,,395
+vi2en_VE_6065,ok,A copy is fine but you should bring a picture.,,511
+vi2en_VE_6066,ok,The room will be finished in about twenty minutes.,,515
+vi2en_VE_6177,ok,About two minutes.,,314
+vi2en_VE_6234,ok,I want to divide it into three batches because the warehouse cannot receive all the goods at once.,,886
+vi2en_VE_6311,ok,"Excuse me, does this train go to the city center?",,588
+vi2en_VE_6500,ok,The speaker is at the exchange area.,,423
+vi2en_VE_6619,ok,Does the car have a child seat available?,,458
+vi2en_VE_6797,ok,Around six o'clock is not too crowded yet?,,493
+vi2en_VE_6855,ok,"I found it, is this the right one?",,448
+vi2en_VE_6932,ok,Can I add another ball?,,348
+vi2en_VE_6948,ok,I was able to get through before I arrived.,,471
+vi2en_VE_6965,ok,I'm sending it right now.,,399
+vi2en_VE_7042,ok,I need to ask about a lost item.,,427
+vi2en_VE_7082,ok,Can I go with the baby to the changing room?,,507
+vi2en_VE_7194,ok,What time do you want to deliver?,,399
+vi2en_VE_7346,ok,Please send me the exact location.,,412
+vi2en_VE_7355,ok,Maximum sixty-five.,,337
+vi2en_VE_7452,ok,Okay I can in.,,351
+vi2en_VE_7542,ok,Can I try this shirt in a large size?,,482
+vi2en_VE_7611,ok,I want to get the tracking code.,,393
+vi2en_VE_7745,ok,Where do you think I lost myself?,,406
+vi2en_VE_7765,ok,I am standing near the main gate next to the coffee shop.,,553
+vi2en_VE_7804,ok,I just finished transferring it please check it,,457
+vi2en_VE_7809,ok,Do you want to buy popcorn?,,377
+vi2en_VE_7845,ok,Express delivery service pick up before eight in the evening.,,545
+vi2en_VE_7938,ok,He left the room right away and used the stairs.,,529
+vi2en_VE_8014,ok,I haven't received the confirmation letter yet.,,485
+vi2en_VE_8130,ok,I took a painkiller this morning.,,399
+vi2en_VE_8273,ok,I am standing in front of the convenience store and the green coffee shop.,,683
+vi2en_VE_8449,ok,I am coming now.,,351
+vi2en_VE_8558,ok,What time does it open in the evening?,,411
+vi2en_VE_8606,ok,Not yet but the operations department needs to confirm the personality traits.,,733
+vi2en_VE_8653,ok,This week's progress is a little behind schedule.,,528
+vi2en_VE_8762,ok,The correct address is the house next door but the knife is standing in the wrong place at the beginning of the street.,,969
+vi2en_VE_8785,ok,I don't quite understand the second example.,,505
+vi2en_VE_8787,ok,If I don't cancel the instructor will change the route inside?,,607
+vi2en_VE_8860,ok,Do you have your passport?,,333
+vi2en_VE_8940,ok,Let me try it first.,,336
+vi2en_VE_9048,ok,This model is twenty percent off.,,397
+vi2en_VE_9469,ok,About thirty minutes ago after a brisk walk.,,474
+vi2en_VE_9558,ok,"Thank you, I'll pass it to my sister.",,517
+vi2en_VE_9570,ok,Can the elevator be used?,,342
+vi2en_VE_9663,ok,Is it far to walk from the hotel to the Old Quarter?,,571
+vi2en_VE_9737,ok,"A black part is out, the rest needs five more minutes.",,593
+vi2en_VE_9740,ok,I need a quote for five hundred products.,,473
+vi2en_VE_9890,ok,I entered it but the door still doesn't open.,,526
+vi2en_VE_9921,ok,What field are you working in?,,368
+en2vi_EV_0157,ok,Chỉ phát tất cả nhạc được phát hành từ năm một nghìn chín trăm chín mươi đến hai nghìn.,,999
+en2vi_EV_0182,ok,"À, một lúc, vâng, nhưng tour drama bốn, không được tuyệt vời lắm.",,887
+en2vi_EV_0228,ok,Tôi có nhớ đặt báo thức nhắc nhở cho cuộc hẹn bác sĩ tiếp theo của mình không?,,806
+en2vi_EV_0240,ok,Nhớ là tôi đã đặt một cái bánh cho bữa tiệc sinh nhật tối nay rồi. Cho tôi biết tình trạng nhé.,,988
+en2vi_EV_0250,ok,Ok bạn. Vậy chúng tôi sẽ gửi tiền thanh toán cho Fossil Gas. Tôi có thể giúp gì khác cho bạn hôm nay không?,,1060
+en2vi_EV_0333,ok,Và tai tôi hơi ù một chút. Cảm thấy hơi không ổn.,,632
+en2vi_EV_0358,ok,"734 Main Street, Harper Valley, Oregon, sáu bảy hai chín bảy.",,759
+en2vi_EV_0383,ok,"Vậy tôi nghĩ chúng ta có thể làm là nếu đặt lịch hẹn trực tiếp tại một trong các phòng khám của chúng tôi, nó không phải là trường hợp khẩn cấp.",,1264
+en2vi_EV_0491,ok,Bạn chỉ cần khoảng mười đô la cho tiền ăn uống và xăng xe thôi. Bạn tôi lái xe nên chúng tôi thường ai cũng góp vài đô la cho tiền xăng.,,1286
+en2vi_EV_0523,ok,Vậy anh ấy bao nhiêu tuổi khi điều đó xảy ra?,,515
+en2vi_EV_0752,ok,"Vâng, có điều gì mà bạn đặc biệt mong muốn nhận được từ buổi tư vấn này không?",,780
+en2vi_EV_0894,ok,"Vâng, vậy thôi, chuyển sang phần tiếp theo nhé. Anh có dị ứng gì không ạ?",,830
+en2vi_EV_1173,ok,Tôi có phải lo lắng về việc xe của tôi bị trượt bánh trên lối vào để ở không?,,788
+en2vi_EV_1212,ok,"Và nó có đau không, là nó đau suốt hay là nó đến rồi đi?",,732
+en2vi_EV_1229,ok,Vậy chúng tôi sẽ gửi thanh toán của bạn cho Fossil Gas. Tôi có thể giúp gì thêm cho bạn không?,,890
+en2vi_EV_1508,ok,Tôi sẽ xem nó như khi giờ làm việc thường của tôi là từ mười hai giờ đến ba giờ hoặc gì đó.,,985
+en2vi_EV_1725,ok,"Ừm, tôi làm chủ một nhà hàng, tôi mở một tiệm sushi.",,657
+en2vi_EV_1829,ok,"Không, đó là tất cả những gì tôi cần giúp đỡ. Cảm ơn bạn rất nhiều vì đã giúp đỡ.",,851
+en2vi_EV_1863,ok,Nhiệt độ sẽ giữ nguyên hay sẽ lạnh hơn vậy?,,522
+en2vi_EV_2177,ok,"Vâng, chắc chắn rồi. Buồn thật. Và anh đã có con khỉ đó bao lâu rồi?",,863
+en2vi_EV_2248,ok,Nếu có mười bước dễ dàng để làm mình nổi giận thì đó sẽ là những bước gì?,,785
+en2vi_EV_2316,ok,"Ý tôi là một số người bị lo âu thì cần phải dùng thuốc để kiểm soát nó, nhưng đó không phải là điều chúng tôi đề xuất ngay từ đầu.",,1263
+en2vi_EV_2364,ok,Sự khó chịu lớn nhất mà mọi người gặp phải liên quan đến sở thích cá nhân là cái mà bạn đã đề cập trước đó điều khiển từ xa thường bị mất trong phòng.,,1300
+en2vi_EV_2388,ok,Không chỉ một lần đâu. Mỗi lần tôi đi xe buýt là có chuyện gì đó không tốt xảy ra với tôi hoặc với người khác trên xe.,,1099
+en2vi_EV_2390,ok,Tôi cần bạn thêm việc chăm sóc chó vào danh sách công việc của tôi.,,639
+en2vi_EV_2401,ok,"Dạ, chào anh, em tên là Patricia Johnson. Em làm mất thẻ ghi nợ rồi. Anh/chị gửi thẻ mới cho em được không ạ?",,1247
+en2vi_EV_2476,ok,"Ừm, công việc hiện tại hơi căng thẳng một chút. Tôi đang có nhiều việc phải làm.",,829
+en2vi_EV_2748,empty,,ASR recognized no speech,162
+en2vi_EV_2802,ok,"Mặc dù tôi không thể nói rằng mọi thứ ở đó đều hoàn hảo, nhưng tôi vẫn rất trân trọng những gì công ty đã cho tôi, đặc biệt là nhiều cơ hội.",,1334
+en2vi_EV_3057,ok,"Ừm, có ai muốn ghép nó lại không? Thực ra tôi có thể vẫn ghép được nếu bạn muốn. Ừm, cho các bộ phận của bạn vào cái này.",,1246
+en2vi_EV_3248,ok,Tôi có bao lâu để luộc trứng?,,398
+en2vi_EV_3459,ok,Ba mươi hai tuổi. Được rồi. Anh/chị có thể cho tôi biết dòng đầu tiên của địa chỉ và mã bưu chính của anh được không?,,1245
+en2vi_EV_3775,ok,Gọi cho tôi một chiếc taxi đưa tôi ra sân bay vào thứ Sáu lúc năm giờ ba mươi phút sáng.,,867
+en2vi_EV_3791,ok,"Cảm ơn bạn đã đến và tôi sẽ gửi biên bản cuộc họp cho bạn, vui lòng đưa tất cả thông tin của bạn vào thư mục chia sẻ để mọi người đều có thể chia sẻ thông tin.",,1435
+en2vi_EV_4009,ok,Chúng tôi thật may mắn. Chúng tôi có được bàn cuối cùng còn trống cho hai người mà thậm chí còn không có đặt bàn. Bạn có thấy cái hàng dài phía sau chúng tôi không?,,1385
+en2vi_EV_4177,ok,"Chào bạn, tôi là Michael Wilson. Tôi muốn chuyển tiền giữa các tài khoản của mình.",,753
+en2vi_EV_4250,ok,"Về cái tiêu chảy đó, mỗi ngày bạn đi vệ sinh bao nhiêu lần?",,668
+en2vi_EV_4294,ok,Cho tôi chi tiết hồ sơ Twitter của tôi bao gồm tổng số người theo dõi.,,691
+en2vi_EV_4321,ok,Ok tôi sẽ đọc về thuế bây giờ để chúng ta hiểu những gì bạn cần làm.,,796
+en2vi_EV_4505,ok,Điều đáng ngạc nhiên là mọi người dành rất nhiều sự chú ý cho việc sửa đổi điện thoại di động. Kiểu như mỗi tháng bạn lại thấy một sản phẩm mới ra mắt hay gì đó.,,1437
+en2vi_EV_4810,ok,"Chào bạn, tôi là Elizabeth Rodriguez. Giờ làm việc của chi nhánh địa phương là mấy giờ ạ?",,804
+en2vi_EV_5187,ok,"Không đời nào, tôi biết lúc này anh đang hơi thiếu tiền. Không cần anh phải trả hết hóa đơn đâu.",,953
+en2vi_EV_5269,ok,Không chỉ là thuốc gây tiêu chảy cho dương vật.,,481
+en2vi_EV_5301,ok,"Chỉ để xác nhận, bạn đã đặt báo thức réo lúc tám giờ.",,645
+en2vi_EV_5455,ok,Bây giờ anh có những triệu chứng đó không hay là chúng đã hết rồi?,,661
+en2vi_EV_5482,ok,Được rồi. Vậy bạn nhớ lúc đó đang làm gì không?,,576
+en2vi_EV_5600,ok,"Vâng, tôi muốn có thời gian chất lượng với bạn bè và ra ngoài, thật là tuyệt. Nhưng chúng ta sẽ xem sao.",,1079
+en2vi_EV_5621,ok,Nói cho tôi biết nhiệt độ ở thành phố chúng ta lúc mười hai giờ chiều là bao nhiêu.,,768
+en2vi_EV_5655,ok,Đăng một trạng thái mới trên Facebook là tôi đang tận hưởng thời tiết đẹp.,,701
+en2vi_EV_5674,ok,Cho tôi tóm tắt lại tình hình sprint hiện tại được không?,,574
+en2vi_EV_5720,ok,"Vâng, tôi vừa từ trường dạy ngôn ngữ về. Ở đó họ bắt chúng tôi phải nói tiếng Pháp cả ngày, không được dùng tiếng Anh.",,1163
+en2vi_EV_5761,ok,"Bạn có đo nó gần đây không, bằng đồng hồ hoặc cái gì tương tự?",,679
+en2vi_EV_5890,ok,Nhưng không phải vì tôi thực sự lo lắng đâu vì chuyện này rất kỳ lạ.,,688
+en2vi_EV_5935,ok,Tôi tên là Sarah Smith và ngày sinh của tôi là ngày mười chín tháng tám năm một chín tám mươi.,,940
+en2vi_EV_5957,ok,Nó ở phía sau mắt à? Đó là chỗ đau hả?,,569
+en2vi_EV_6047,ok,"Khoảng bảy giờ. Và ừm, mất bao lâu để sưng lên vậy?",,762
+en2vi_EV_6054,ok,"Một số người bị huyết khối và những người đó có thể tìm thấy ở chân hoặc ngực, nên ở phổi của bạn,",,967
+en2vi_EV_6218,ok,"Chiếc xe nâng màu xanh đó, là bạn không dùng nó mỗi ngày đâu, nên bạn chỉ dùng nó thỉnh thoảng thôi, đúng không?",,1086
+en2vi_EV_6239,ok,"Ok, vậy là hoàn hảo. Cảm ơn bạn rất nhiều vì đã giúp đỡ.",,709
+en2vi_EV_6340,ok,Cuộc hẹn của họ đã được lên lịch vào thứ năm tám giờ sáng. Tôi có thể giúp gì thêm cho bạn không?,,921
+en2vi_EV_6426,ok,Dễ sử dụng đã trở thành một mối quan tâm lớn khác mà với bảng trắng chúng ta có thể thấy đó là một thiết bị dễ sử dụng.,,1132
+en2vi_EV_6502,ok,"Ừm, tôi sẽ cho lâu hơn thế. Cho khoảng một tiếng thôi.",,644
+en2vi_EV_6534,ok,"Không, anh ấy là vậy. Có những sếp sẽ hơi tùy tiện một chút, nhưng sếp của tôi thì không. Anh ấy luôn tuân thủ quy tắc rất nghiêm ngặt.",,1363
+en2vi_EV_6557,ok,Và ừm tôi chỉ cảm thấy cần phải gọi cho các bạn và cần lấy thêm thông tin về những gì có thể đang xảy ra.,,1141
+en2vi_EV_6602,ok,"Tôi nghĩ có lẽ là nhiễm trùng đường tiết niệu đơn giản hay nhiễm trùng đường tiết niệu, nhiễm trùng bàng quang, cái này có thể điều trị dễ dàng. Vậy tôi sẽ kê cho bạn một liệu trình kháng sinh hôm nay.",,1688
+en2vi_EV_6618,ok,"Vâng, cảm ơn bạn đã gọi. Chúc bạn một ngày tốt lành.",,637
+en2vi_EV_6709,ok,Việc làm của bạn đã được lên lịch vào thứ Tư lúc tám giờ ba mươi sáng.,,723
+en2vi_EV_6929,ok,Hai nghìn ba trăm ba mươi từ GMT cộng bốn trăm ba mươi sang GMT hai trăm.,,799
+en2vi_EV_6960,ok,Hôm nay tôi có cần mang Emokrallel đi làm không ạ?,,601
+en2vi_EV_7227,ok,Có đau hay mùi hắc hay phải đi vệ sinh thường xuyên hơn bình thường không?,,685
+en2vi_EV_7335,ok,Và nó có một cái kết hay. Tôi sẽ không làm hỏng nó cho bạn đâu.,,755
+en2vi_EV_7389,ok,Vậy là nếu người dùng không muốn dùng giọng nói thì họ có thể tắt đi và bạn không bị điều khiển từ xa vô tình thay đổi gì cả.,,1165
+en2vi_EV_7405,ok,Bạn có thể cung cấp những bài nhạc giống như của tôi được không?,,598
+en2vi_EV_7409,ok,Sếp tôi bảo tôi có thể về sớm để nghỉ trưa dài vào một ngày khác. Tôi quyết định đợi và nghỉ trưa dài vào một dịp khác.,,1197
+en2vi_EV_7443,ok,Tôi đã đặt thẻ ghi nợ thay thế của bạn rồi. Tôi có thể giúp gì thêm cho bạn không?,,846
+en2vi_EV_7496,ok,Và để tìm hiểu thêm hoặc tìm ra những thứ không hiển nhiên hay không được biết.,,827
+en2vi_EV_7675,ok,"Sao không? À, tôi sẵn sàng ăn rồi. Không cần gọi bác sĩ đâu. Nếu chúng ta chạy đến nhà hàng, tôi có thể đến nhà vệ sinh và bạn gọi món nhé.",,1388
+en2vi_EV_7690,ok,"Được rồi vậy, cứ cẩn thận nhé, chúc mọi điều tốt lành.",,620
+en2vi_EV_7713,ok,Nhưng tôi chỉ có chín trăm đô la tiền mặt ở đây. Anh có thể cho tôi đi với chín trăm tỷ không?,,922
+en2vi_EV_7738,ok,"Vâng, tôi có, nhưng vị cá hấp ở nhà hàng đó không ngon. Cá không chín kỹ và quá mặn.",,1025
+en2vi_EV_7757,ok,"Cái đó hơi kỳ lạ vì ngón cái của bạn hơi nhô lên. Nên họ nghĩ ra cái gì đó như thế này, che đi. Vậy thì ở đây.",,1250
+en2vi_EV_7818,ok,"Chào bạn, tôi là cô James Johnson, tôi muốn biết số dư tài khoản của tôi.",,741
+en2vi_EV_7979,ok,Bây giờ bạn đã được đặt chỗ rồi. Chuyến bay khởi hành lúc mười sáu giờ bốn mươi lăm và bạn sẽ đến Sydney lúc chín giờ sáng theo giờ địa phương. Số hiệu chuyến bay là NW476.,,1706
+en2vi_EV_8062,ok,"Ừm, cái hình này sẽ cho bạn một cái nhìn sơ qua về kiểu dáng và cảm giác mà cái điều khiển đó nên có.",,1102
+en2vi_EV_8179,ok,Ai đã viết thư cho tôi hoặc nhắc đến tôi trên mạng xã hội vậy?,,611
+en2vi_EV_8189,ok,"Bạn có nghĩ rằng có mối liên hệ nào giữa hai thứ, giữa loại sản phẩm bạn đang dùng và các triệu chứng của bạn không?",,1072
+en2vi_EV_8453,ok,Vâng. Và ờ bạn có ở một nơi kín đáo để nói chuyện thoải mái không?,,831
+en2vi_EV_8573,ok,"Nó không nên quá lớn, nhưng tôi không nghĩ chúng ta có thể làm nó quá nhỏ vì nó phải có nhiều chức năng.",,977
+en2vi_EV_8596,ok,Chế độ im lặng bật cho đến khi tôi về nhà sau giờ làm.,,593
+en2vi_EV_8630,ok,Tôi nghĩ chúng ta cần phải đồng bộ hóa việc ra mắt thiết bị đã được người dùng thử nghiệm với một sự kiện đặc biệt nào đó.,,1104
+en2vi_EV_8694,ok,Xóa danh sách người bắt đầu bằng chữ M trong danh bạ của tôi.,,660
+en2vi_EV_8727,ok,"Vâng, lại là bên trái. Nó kiểu như quanh tai trái của tôi và tai hơi dài, nên đường nét cằm của tôi đang hơi tê ở khu vực này.",,1318
+en2vi_EV_8769,ok,Và họ phải đợi đến mùa thích hợp mới làm được những việc đó.,,624
+en2vi_EV_8971,ok,"Vâng, tôi đang tắm thì bạn gọi. Tôi thấy bạn gọi và cố gọi lại, nhưng tôi nghĩ điện thoại của bạn đã tắt rồi.",,1093
+en2vi_EV_9018,ok,"Google, tôi cần một máy hút bụi phòng khách. Bạn có thể bật máy hút bụi không?",,778
+en2vi_EV_9209,ok,"Ở giữa, được rồi. Và có triệu chứng nào khác kèm theo không? Anh/chị có bị buồn nôn và nôn không?",,1099
+en2vi_EV_9306,ok,Chào buổi sáng. Tôi muốn mở một tài khoản tiết kiệm. Anh/chị có thể cho tôi biết cách làm được không?,,968
+en2vi_EV_9341,ok,"Tiền, chắc chắn rồi, chắc chắn rồi. Cái nào? Bao nhiêu? Bada bing, bada boom.",,857
+en2vi_EV_9462,ok,Thay thẻ và bạn muốn thay thẻ nào?,,415
+en2vi_EV_9953,ok,Vậy bạn có câu hỏi gì muốn hỏi tôi không?,,490
+vi2ko_VK_0170,ok,전화가 왔어요.,,447
+vi2ko_VK_0242,ok,버스에 에어컨 있어요?,,472
+vi2ko_VK_0300,ok,Khi rỗi anh thường làm gì?,,522
+vi2ko_VK_0307,ok,뭐가 있어요?,,375
+vi2ko_VK_0332,ok,죄송하지만 시청에 가려면 버스를 어디서 타야 하나요?,,837
+vi2ko_VK_0403,ok,어디가 아프세요?,,426
+vi2ko_VK_0415,ok,저는 보통 색깔인 것을 좋아해요.,,551
+vi2ko_VK_0419,ok,제가 ioc를 선택해 드릴까요?,,521
+vi2ko_VK_0637,ok,저는 각 사람별로 따로 할게요.,,559
+vi2ko_VK_0642,ok,여기 맛있는 거 뭐 있어요?,,480
+vi2ko_VK_0709,ok,베트남으로 돌아가는 게 더 좋겠어요.,,623
+vi2ko_VK_0753,ok,서비스 부서에 전화할 때 몇 번으로 연결해야 하나요?,,729
+vi2ko_VK_0755,ok,얼마나 만족하세요?,,432
+vi2ko_VK_0765,ok,안전벨트는 어떻게 매나요?,,516
+vi2ko_VK_0875,ok,저희는 한 번도 만난 적이 없어요?,,632
+vi2ko_VK_0918,ok,취미가 뭐예요?,,409
+vi2ko_VK_1113,ok,오늘 저는 체크아웃하고 싶어요.,,520
+vi2ko_VK_1115,ok,힘든 일 때문에 피곤하고 스트레스가 쌓인 것 같네요.,,839
+vi2ko_VK_1152,ok,너무 넓어요.,,352
+vi2ko_VK_1165,ok,구이 닭갈비 있어요.,,462
+vi2ko_VK_1207,ok,괜찮아요?,,326
+vi2ko_VK_1262,ok,저 어제 저녁부터 아팠어요.,,561
+vi2ko_VK_1331,ok,이 티켓이 왜 다른 거예요,,437
+vi2ko_VK_1348,ok,"십만 오천, 십만 오천입니다.",,624
+vi2ko_VK_1453,ok,너무 비싼데 할인할 수가 없나요?,,570
+vi2ko_VK_1589,ok,지금 몇 시예요?,,377
+vi2ko_VK_1679,ok,네 도움이 필요하시면 저를 수지라고 불러주세요,,675
+vi2ko_VK_1691,ok,가을은 봄의 독서 시즌과 같아요,,566
+vi2ko_VK_1735,ok,저는 가을과 봄을 좋아해요.,,527
+vi2ko_VK_1939,ok,"네, 월세랑 관리비 합쳐서 80달러입니다.",,788
+vi2ko_VK_2035,ok,도착하면 알려주실 수 있나요?,,537
+vi2ko_VK_2113,ok,시원해요,,302
+vi2ko_VK_2270,ok,건물 뒤쪽도 찍어 주세요.,,501
+vi2ko_VK_2281,ok,방금 전에 거꾸로 하면 여기를 찔러서 빼면 돼요,,757
+vi2ko_VK_2317,ok,여성용 의류 건조기 정도 되는 거예요,,571
+vi2ko_VK_2371,ok,몇 일에요?,,358
+vi2ko_VK_2385,ok,오늘 제가 드릴게요.,,405
+vi2ko_VK_2428,ok,정확한 위치를 알려주세요.,,530
+vi2ko_VK_2509,ok,저 자리 좀 찾아주시겠어요?,,489
+vi2ko_VK_2524,ok,아마 감기 걸린 것 같아요.,,523
+vi2ko_VK_2542,ok,저 사람들이 먹는 건 무슨 요리예요?,,557
+vi2ko_VK_2775,ok,여기서 사진을 씻을 수 있나요?,,556
+vi2ko_VK_2808,ok,기차 침대 예약으로 다시 바꾸고 싶은데 아직 자리 있나요?,,828
+vi2ko_VK_2955,ok,무슨 이유가 있나요,,405
+vi2ko_VK_3012,ok,오늘 무슨 요일이에요?,,423
+vi2ko_VK_3141,ok,기차표를 사고 싶어요.,,465
+vi2ko_VK_3169,ok,잘 자요.,,313
+vi2ko_VK_3210,ok,짐 보낼 짐 있나요?,,433
+vi2ko_VK_3221,ok,저를 안내해 주실 수 있나요?,,536
+vi2ko_VK_3230,ok,햄버거 하나랑 콜라 작은 거 주세요.,,620
+vi2ko_VK_3292,ok,여름이요,,320
+vi2ko_VK_3343,ok,예약하고 싶어요.,,383
+vi2ko_VK_3366,ok,저 좀 도와주세요.,,418
+vi2ko_VK_3408,ok,시내로 들어가면 얼마예요?,,493
+vi2ko_VK_3562,ok,메뉴판 여기 있어요,,384
+vi2ko_VK_3569,ok,저를 속이지 마세요.,,435
+vi2ko_VK_3621,ok,신호등 앞에 멈춰 주세요.,,524
+vi2ko_VK_3625,ok,어서 오세요.,,320
+vi2ko_VK_3675,ok,네가 뭘 사용하나요?,,432
+vi2ko_VK_3681,ok,오늘 뭐 시키셨어요?,,438
+vi2ko_VK_3753,ok,도착했어요 여기는 차량 주차장 호텔이에요,,628
+vi2ko_VK_3778,ok,얼마나 늦었나요?,,454
+vi2ko_VK_3793,ok,여기서 드실 거예요 아니면 가져가실 거예요,,609
+vi2ko_VK_3857,ok,너무 비싸요 할인해 주실 수 있나요,,577
+vi2ko_VK_3884,ok,감사합니다 죄송합니다.,,466
+vi2ko_VK_4000,ok,전화 좀 해도 될까요? 잠깐 전화 좀 해도 괜찮을까요?,,762
+vi2ko_VK_4089,ok,스트레스 줄이려면 어떻게 해야 하나요?,,565
+vi2ko_VK_4095,ok,말씀드렸어요,,326
+vi2ko_VK_4284,ok,여기서 짐을 두고 가도 돼요?,,530
+vi2ko_VK_4389,ok,호치민까지 몇 시간 걸리나요?,,539
+vi2ko_VK_4491,ok,기차는 조금 늦을까요?,,509
+vi2ko_VK_4547,ok,짐 옮겨 주세요.,,389
+vi2ko_VK_4594,ok,외곽 기차역은 어디에 있나요?,,587
+vi2ko_VK_4618,ok,목걸이나 팔찌를 가지고 사람이 많은 곳에 가더라도 신경 써야 해요,,950
+vi2ko_VK_4689,ok,티켓은 어디서 파나요?,,450
+vi2ko_VK_4690,ok,Do you go often?,,379
+vi2ko_VK_4827,ok,베트남 쌀국수 있어요?,,478
+vi2ko_VK_4860,ok,제가 아직 예약하지 않았는데 자리 남아 있는지 궁금합니다.,,723
+vi2ko_VK_5013,ok,누구세요?,,334
+vi2ko_VK_5250,ok,좀 더 가까이 서세요,,437
+vi2ko_VK_5333,ok,없어요,,272
+vi2ko_VK_5369,ok,1인 숙박비는 얼마예요?,,507
+vi2ko_VK_5371,ok,이쪽으로 가면 돼요,,390
+vi2ko_VK_5373,ok,이거 뭐예요?,,355
+vi2ko_VK_5428,ok,중앙에 서서 집중하세요.,,489
+vi2ko_VK_5456,ok,이 프로그램은 몇 시에 있나요?,,508
+vi2ko_VK_5562,ok,괜찮아요,,305
+vi2ko_VK_5592,ok,저는 보통 골프를 쳐요.,,517
+vi2ko_VK_5615,ok,검진을 받고 싶어요.,,434
+vi2ko_VK_5664,ok,"할머니 할아버지 걱정 마세요, 여기 공용 열쇠 있어요.",,791
+vi2ko_VK_5791,ok,"죄송합니다, 여권을 잃어버렸어요.",,606
+vi2ko_VK_5840,ok,여기 가려면 어떤 길로 가야 해요?,,563
+vi2ko_VK_5871,ok,가격표 있나요?,,358
+vi2ko_VK_5906,ok,하루에 싱글룸은 얼마예요?,,516
+vi2ko_VK_5925,ok,지하철역 입구는 어디예요?,,546
+vi2ko_VK_6020,ok,열이 나요,,338
+vi2ko_VK_6091,ok,여기서 볼 만한 곳 있으면 알려 주세요.,,585
+vi2ko_VK_6135,ok,괜찮아요 실수할 수도 있죠,,482
+vi2ko_VK_6249,ok,그 동작이 무슨 뜻인가요?,,482
+vi2ko_VK_6392,ok,차량은 다섯 번째 정류장에서 내려주세요.,,626
+vi2ko_VK_6417,ok,오늘 밤까지만요.,,423
+vi2ko_VK_6481,ok,빨리 고쳐 주세요.,,413
+vi2ko_VK_6503,ok,이 가방 좀 열어봐요 이게 뭐예요?,,608
+vi2ko_VK_6609,ok,"예약했어요, 맞죠?",,467
+vi2ko_VK_6753,ok,필름 좀 닦아 주세요.,,482
+vi2ko_VK_6787,ok,"여러분 이 약을 한번 드셔보세요, 8시간마다 두 알씩 드시면 돼요.",,960
+vi2ko_VK_6799,ok,민수 씨 혹시 그 서류 작업 다 끝냈어요?,,700
+vi2ko_VK_6838,ok,직진하시면 거기서 찾을 수 있을 거예요.,,587
+vi2ko_VK_6861,ok,제가 보여 드릴게요,,376
+vi2ko_VK_6894,ok,이십만 원 이십만 원 줄여주세요.,,630
+vi2ko_VK_6985,ok,제가 몇 사이즈를 입어야 할지 잘 모르겠어요.,,659
+vi2ko_VK_7009,ok,보통 6월에 시작해요,,476
+vi2ko_VK_7065,ok,죄송합니다 그분은 출장 가셨어요.,,589
+vi2ko_VK_7281,ok,교북이랑 같이 가요.,,440
+vi2ko_VK_7335,ok,네 이쪽으로 넘겨 주세요.,,494
+vi2ko_VK_7340,ok,그거 무슨 일이에요 무슨 일 있나요,,546
+vi2ko_VK_7347,ok,거실에 에어컨 있어요?,,460
+vi2ko_VK_7390,ok,얼마나 비용이 들어요?,,445
+vi2ko_VK_7398,ok,어디까지 가면 특산품을 살 수 있나요?,,635
+vi2ko_VK_7403,ok,너무 작아요,,309
+vi2ko_VK_7490,ok,안녕히 가세요.,,371
+vi2ko_VK_7505,ok,"네, 아주 좋습니다.",,418
+vi2ko_VK_7548,ok,방이 너무 춥네요.,,433
+vi2ko_VK_7551,ok,이거 너무 질리지 않죠?,,484
+vi2ko_VK_7615,ok,빨리 좀 상기시켜 주세요.,,487
+vi2ko_VK_7702,ok,제가 도와드릴 일이 있으신가요,,505
+vi2ko_VK_7729,ok,이게 가장 잘 팔리는 거예요,,457
+vi2ko_VK_7760,ok,얼마예요?,,332
+vi2ko_VK_7781,ok,그분 집에 계세요?,,404
+vi2ko_VK_7787,ok,누구세요?,,333
+vi2ko_VK_7851,ok,음식 주문하시나요?,,413
+vi2ko_VK_7927,ok,이 분이 어떻게 도와드릴 수 있을까요?,,605
+vi2ko_VK_8019,ok,교체 가능해요?,,340
+vi2ko_VK_8203,ok,한 잔 더 주세요.,,385
+vi2ko_VK_8259,ok,안녕하세요 혹시 저에게 연락 주신 건가요 저는 83호에 있어요,,923
+vi2ko_VK_8470,ok,소화가 안 돼요 어떤 약을 먹어야 하나요,,642
+vi2ko_VK_8626,ok,오늘 공연 정말 훌륭했어요.,,503
+vi2ko_VK_8662,ok,이 재킷은 얼마예요?,,429
+vi2ko_VK_8767,ok,퇴직하시면 보통 뭐 하세요,,494
+vi2ko_VK_8787,ok,계산서를 제 부서로 보내주세요.,,578
+vi2ko_VK_8836,ok,지금은 손님이 적은 시기이니 좀 깎아 주시겠어요?,,847
+vi2ko_VK_8880,ok,저는 숲을 산책하는 것을 좋아해요.,,590
+vi2ko_VK_8902,ok,아침 식사 하세요?,,423
+vi2ko_VK_8921,ok,거기까지 얼마나 걸려요?,,463
+vi2ko_VK_8934,ok,그거 저한테 딱 맞아요.,,463
+vi2ko_VK_8940,ok,이 근처에 관광 명소가 있나요?,,577
+vi2ko_VK_9045,ok,빨대 어디에 있어요?,,406
+vi2ko_VK_9056,ok,의사 선생님 좀 불러주세요,,490
+vi2ko_VK_9110,ok,พี่ช่วยถือกระเป๋าหนังสือให้ฉันหน่อยได้ไหมคะ,,615
+vi2ko_VK_9141,ok,네 제가 말씀드릴게요,,423
+vi2ko_VK_9191,ok,축을 잡으세요 행운을 빌어요,,525
+vi2ko_VK_9206,ok,나 메스꺼워요,,393
+vi2ko_VK_9279,ok,뜨거운 물이 어디에 있나요?,,489
+vi2ko_VK_9335,ok,기차표 어디서 사요?,,444
+vi2ko_VK_9371,ok,아침 식사를 방으로 가져다줄 수 있나요?,,656
+vi2ko_VK_9407,ok,잠시만 기다려 주세요.,,435
+vi2ko_VK_9419,ok,그럼요 재미있어요?,,435
+vi2ko_VK_9598,ok,서울에서 호치민까지는 한 시간 걸려요.,,632
+vi2ko_VK_9619,ok,월세가 얼마예요?,,404
+vi2ko_VK_9620,ok,"죄송합니다, 잠시만 기다려 주세요.",,584
+vi2ko_VK_9635,ok,버스해서 여행 티켓을 살 수 있나요?,,608
+vi2ko_VK_9660,ok,자전거 수리는 어디에 있나요?,,513
+vi2ko_VK_9661,ok,어떤 계절을 좋아하세요?,,477
+vi2ko_VK_9675,ok,잠시만요,,350
+vi2ko_VK_9688,ok,여기까지 택시로 얼마나 걸려요?,,543
+vi2ko_VK_9697,ok,오늘 밤에 숙소 아직 빈 방 있나요?,,600
+vi2ko_VK_9706,ok,휴지 어디서 파나요?,,430
+vi2ko_VK_9730,ok,죄송하지만 안 돼요.,,410
+vi2ko_VK_9738,ok,당신 어디서 오셨어요?,,454
+vi2ko_VK_9807,ok,거기로 가려면 어디로 내려가야 하나요?,,610
+vi2ko_VK_9831,ok,조금 말씀해 주시겠어요?,,486
+vi2ko_VK_9867,ok,"네, 보시죠.",,388
+vi2ko_VK_9914,ok,기차역이 어디예요?,,421
+vi2ko_VK_9923,ok,어디서 물레놀이를 볼 수 있나요?,,587
+vi2ko_VK_9971,ok,여기 있어요.,,283
+ko2vi_VK_0170,ok,Có điện thoại gọi đến.,,321
+ko2vi_VK_0242,ok,Có hướng dẫn viên tiếng Việt không ạ?,,401
+ko2vi_VK_0300,ok,Khi nào có thời gian thì bạn làm gì?,,430
+ko2vi_VK_0307,ok,Không có gì cả?,,281
+ko2vi_VK_0332,ok,"Xin lỗi, tôi có thể biết nó ở đâu trong thành phố được không ạ?",,663
+ko2vi_VK_0403,ok,Anh/Chị ở đâu ạ?,,349
+ko2vi_VK_0415,ok,Tôi thích màu sắc trầm.,,330
+ko2vi_VK_0419,ok,Chọn cái nào ạ?,,281
+ko2vi_VK_0637,ok,Mỗi người tự tính nhé.,,337
+ko2vi_VK_0642,ok,Ở đây có gì ngon vậy?,,349
+ko2vi_VK_0709,ok,Chắc là quay về Việt Nam sẽ tốt hơn.,,450
+ko2vi_VK_0753,ok,Dịch vụ phòng là bao nhiêu lần ạ?,,433
+ko2vi_VK_0755,ok,Tôi rất hài lòng. Bao nhiêu tiền ạ?,,457
+ko2vi_VK_0765,ok,Dây an toàn mặc như thế nào ạ?,,422
+ko2vi_VK_0875,ok,Chúng ta chưa gặp nhau à?,,347
+ko2vi_VK_0918,ok,Sở thích của bạn là gì ạ?,,393
+ko2vi_VK_1113,ok,Hôm nay tôi muốn check-out rồi về.,,452
+ko2vi_VK_1115,ok,Không có gì nghiêm trọng đâu. Chỉ là khi cần thôi.,,576
+ko2vi_VK_1152,ok,Nó rộng quá.,,276
+ko2vi_VK_1165,ok,Có món sườn nướng ạ.,,359
+ko2vi_VK_1207,ok,Không sao đâu ạ.,,278
+ko2vi_VK_1262,ok,Hôm qua bắt đầu từ mồ hôi rồi.,,464
+ko2vi_VK_1331,ok,Anh/chị muốn ghế nào ạ?,,389
+ko2vi_VK_1348,ok,Mười năm nghìn won ạ.,,358
+ko2vi_VK_1453,ok,Nó đắt quá à? Có giảm giá không ạ?,,511
+ko2vi_VK_1589,ok,Bây giờ mấy giờ ạ?,,335
+ko2vi_VK_1679,ok,"Vâng, cần giúp gì cứ gọi điện cho tôi nhé.",,540
+ko2vi_VK_1691,ok,Mùa thu là mùa tuyệt vời nhất để đọc sách.,,508
+ko2vi_VK_1735,ok,Tôi thích mùa thu và mùa xuân.,,389
+ko2vi_VK_1939,ok,80 đô la ạ.,,353
+ko2vi_VK_2035,ok,Khi đến thì báo cho tôi biết được không ạ?,,485
+ko2vi_VK_2113,ok,Mát quá.,,304
+ko2vi_VK_2270,ok,Xin chụp sao cho cái phía sau cũng thấy được nhé.,,518
+ko2vi_VK_2281,ok,"Có thể lật lại và ở đây là hết rồi, có thể lật lại nữa.",,746
+ko2vi_VK_2317,ok,Góc cá hồi còn mấy tầng ạ?,,425
+ko2vi_VK_2371,ok,Một ngày bao nhiêu ạ?,,337
+ko2vi_VK_2385,ok,Hôm nay tôi trả nhé?,,380
+ko2vi_VK_2428,ok,Cho tôi biết vị trí chính xác nhé.,,428
+ko2vi_VK_2509,ok,Tôi có thể ngồi được không?,,372
+ko2vi_VK_2524,ok,Hình như là hết hạn rồi.,,386
+ko2vi_VK_2542,ok,Họ ăn cái gì vậy ạ?,,407
+ko2vi_VK_2775,ok,"Cảm ơn, ở đây có chụp ảnh không ạ?",,534
+ko2vi_VK_2808,ok,"Tôi muốn đổi thành giường, có chỗ không ạ?",,528
+ko2vi_VK_2955,ok,Lý do là gì vậy?,,347
+ko2vi_VK_3012,ok,Hôm nay là thứ mấy ạ?,,391
+ko2vi_VK_3141,ok,Tôi muốn đặt vé tàu ạ.,,378
+ko2vi_VK_3169,ok,Ngủ ngon nhé.,,287
+ko2vi_VK_3210,ok,Có dịch vụ ủy thác không ạ?,,400
+ko2vi_VK_3221,ok,Bạn có thể chỉ đường cho tôi được không ạ?,,473
+ko2vi_VK_3230,ok,Cho tôi một cái hamburger và một lon coca nhỏ nhé.,,513
+ko2vi_VK_3264,ok,Thời gian biểu diễn là bao lâu ạ?,,406
+ko2vi_VK_3292,ok,R-E là,,306
+ko2vi_VK_3343,ok,Tôi muốn đặt lịch.,,325
+ko2vi_VK_3366,ok,Làm ơn giúp tôi với.,,353
+ko2vi_VK_3408,ok,Đi đến trung tâm mất bao nhiêu tiền ạ?,,445
+ko2vi_VK_3562,ok,Có menu ạ.,,294
+ko2vi_VK_3569,ok,Đừng nhúc nhích nữa.,,370
+ko2vi_VK_3621,ok,Đỗ xe trước đèn giao thông giúp tôi với.,,474
+ko2vi_VK_3625,ok,Vào đi ạ?,,316
+ko2vi_VK_3675,ok,Anh/Chị đang dùng cái gì vậy?,,425
+ko2vi_VK_3681,ok,Hôm nay bạn sẽ làm gì?,,383
+ko2vi_VK_3753,ok,"Đến rồi, khách sạn Lotte ạ.",,442
+ko2vi_VK_3778,ok,Trễ quá.,,323
+ko2vi_VK_3793,ok,Ở đây làm gì vậy? Hay là đóng gói vậy?,,559
+ko2vi_VK_3857,ok,Nó đắt quá. Anh/chị có thể giảm giá được không ạ?,,680
+ko2vi_VK_3884,ok,"Xin chào, cảm ơn. Xin lỗi.",,484
+ko2vi_VK_4000,ok,Tôi có thể gọi điện được không?,,394
+ko2vi_VK_4089,ok,Anh/Chị đang làm gì để giải tỏa căng thẳng vậy?,,550
+ko2vi_VK_4095,ok,Uống rượu rồi.,,292
+ko2vi_VK_4284,ok,Ở đây có thể để thêm đồ được không ạ?,,471
+ko2vi_VK_4389,ok,Đi đến Hồ Chí Minh mất mấy tiếng ạ?,,432
+ko2vi_VK_4491,ok,Có giờ nào muộn hơn không ạ?,,399
+ko2vi_VK_4547,ok,Làm ơn chuyển đồ giúp tôi.,,394
+ko2vi_VK_4594,ok,Tôi gọi thêm một lần nữa. Ga xe khách ngoại ô ở đâu vậy ạ?,,687
+ko2vi_VK_4618,ok,Khi mang theo giấy tờ và vòng tay thì hãy cẩn thận ở những nơi đông người nhé.,,804
+ko2vi_VK_4689,ok,Khu vực bán vé ở đâu ạ?,,401
+ko2vi_VK_4690,ok,Anh/Chị thường đến không?,,386
+ko2vi_VK_4827,ok,Có phở Việt Nam không ạ?,,397
+ko2vi_VK_4860,ok,"Tôi chưa đặt chỗ, còn chỗ trống không ạ?",,474
+ko2vi_VK_5013,ok,Là ai vậy ạ?,,325
+ko2vi_VK_5250,ok,Làm ơn lại gần hơn một chút.,,415
+ko2vi_VK_5333,ok,Không phải đâu,,303
+ko2vi_VK_5369,ok,Phí một lần là bao nhiêu ạ?,,438
+ko2vi_VK_5371,ok,Đi theo hướng này được không ạ?,,412
+ko2vi_VK_5373,ok,Cái này là gì vậy?,,343
+ko2vi_VK_5428,ok,Xin mời tập trung vào giữa.,,373
+ko2vi_VK_5456,ok,Bắt đầu lúc mấy giờ ạ?,,376
+ko2vi_VK_5562,ok,Không sao đâu.,,260
+ko2vi_VK_5592,ok,Thường thì đi golf.,,319
+ko2vi_VK_5615,ok,Tôi muốn nghỉ ngơi.,,347
+ko2vi_VK_5664,ok,"Đừng lo, chìa khóa chính ở đây ạ.",,522
+ko2vi_VK_5791,ok,"Xin lỗi, tôi làm mất cái này rồi.",,449
+ko2vi_VK_5840,ok,Để đi chỗ này thì đi như thế nào ạ?,,478
+ko2vi_VK_5871,ok,Có bảng giá không ạ?,,303
+ko2vi_VK_5906,ok,Cho tôi một phòng đơn. Một ngày bao nhiêu tiền ạ?,,555
+ko2vi_VK_5925,ok,Lối vào ga tàu điện ngầm ở đâu ạ?,,492
+ko2vi_VK_6020,ok,Bạn bị sốt à?,,307
+ko2vi_VK_6091,ok,Nếu có chỗ nào đáng để tham quan thì cho tôi biết nhé.,,559
+ko2vi_VK_6135,ok,Không sao đâu. Có thể sai được mà.,,462
+ko2vi_VK_6217,ok,Tôi khỏe hơn rồi.,,313
+ko2vi_VK_6249,ok,Anh diễn viên đó nổi tiếng à?,,386
+ko2vi_VK_6275,ok,Tôi hiểu rồi. Hóa đơn ở đây. Số tiền này là tiền gì ạ?,,751
+ko2vi_VK_6392,ok,Chiều xuống nhà máy 번장유 à?,,438
+ko2vi_VK_6417,ok,Hôm nay ăn cơm thôi.,,356
+ko2vi_VK_6481,ok,Làm nhanh đi.,,311
+ko2vi_VK_6503,ok,"Mở cái túi ra xem nào, cái này là gì vậy?",,565
+ko2vi_VK_6609,ok,Anh/Chị đã đặt chỗ chưa ạ?,,442
+ko2vi_VK_6753,ok,Làm quy trình phim nhé.,,358
+ko2vi_VK_6787,ok,Anh/Chị uống thuốc đi. Cứ 8 tiếng một viên nhé.,,697
+ko2vi_VK_6799,ok,Tôi đã thấy Min Su Song rồi.,,398
+ko2vi_VK_6838,ok,Đi thẳng đi. Ở đó tìm được không ạ?,,517
+ko2vi_VK_6861,ok,"Vâng, tôi sẽ cho anh xem nhé?",,526
+ko2vi_VK_6894,ok,Tôi sẽ cắt cho anh nhé?,,446
+ko2vi_VK_6985,ok,Tôi không biết cỡ nào.,,344
+ko2vi_VK_7009,ok,Thường thì bắt đầu vào tháng 6.,,442
+ko2vi_VK_7065,ok,"Xin lỗi, anh ấy đang ở công ty.",,492
+ko2vi_VK_7281,ok,Cùng xem nào.,,299
+ko2vi_VK_7335,ok,Để bên kia đi.,,319
+ko2vi_VK_7340,ok,Có vấn đề gì vậy ạ?,,361
+ko2vi_VK_7347,ok,Trong phòng có điều hòa không ạ?,,401
+ko2vi_VK_7390,ok,Chi phí là bao nhiêu ạ?,,377
+ko2vi_VK_7398,ok,Tôi có thể mua đặc sản ở đâu được ạ?,,516
+ko2vi_VK_7403,ok,Nhỏ quá.,,322
+ko2vi_VK_7490,ok,Tạm biệt nhé.,,337
+ko2vi_VK_7505,ok,Tôi hiểu rồi.,,269
+ko2vi_VK_7548,ok,Phòng lạnh lạnh quá.,,355
+ko2vi_VK_7551,ok,Món ăn này không có vị gì nhỉ?,,466
+ko2vi_VK_7615,ok,Làm ơn nhanh lên một chút.,,387
+ko2vi_VK_7702,ok,Tôi có thể giúp gì cho anh?,,467
+ko2vi_VK_7729,ok,Đây là sản phẩm bán chạy nhất ạ.,,439
+ko2vi_VK_7760,ok,Bao nhiêu tiền ạ?,,307
+ko2vi_VK_7781,ok,Bố ở nhà bố à?,,375
+ko2vi_VK_7787,ok,Ai hỏi vậy?,,288
+ko2vi_VK_7851,ok,Anh/Chị đã đặt hàng chưa ạ?,,419
+ko2vi_VK_7927,ok,Tôi có thể giúp gì cho bạn?,,397
+ko2vi_VK_8019,ok,Sẽ là Kyuhan phải không?,,376
+ko2vi_VK_8203,ok,Mình uống một ly nhé?,,345
+ko2vi_VK_8259,ok,Xin chào. Ở đó có mấy giờ ạ? Là 8135 ạ.,,766
+ko2vi_VK_8470,ok,"Tôi bị khó tiêu, tôi nên uống thuốc gì ạ?",,530
+ko2vi_VK_8626,ok,Thật tuyệt vời.,,278
+ko2vi_VK_8662,ok,Giá bản vẽ kỹ thuật là bao nhiêu ạ?,,451
+ko2vi_VK_8767,ok,Sau khi tan làm thì thường làm gì ạ?,,451
+ko2vi_VK_8787,ok,Gửi hóa đơn qua phòng cho tôi nhé.,,444
+ko2vi_VK_8836,ok,Bây giờ là mùa thấp điểm rồi. Giảm giá đi.,,624
+ko2vi_VK_8880,ok,Tôi thích đi dạo trong rừng.,,404
+ko2vi_VK_8902,ok,Có bữa sáng không ạ?,,363
+ko2vi_VK_8921,ok,Đến đó mất mấy tiếng ạ?,,376
+ko2vi_VK_8934,ok,Cái này vừa vặn với tôi rồi.,,471
+ko2vi_VK_8940,ok,Ở khu vực này có điểm du lịch không ạ?,,488
+ko2vi_VK_9045,ok,Con gái tôi ở đâu ạ?,,360
+ko2vi_VK_9056,ok,Gọi bác sĩ giúp tôi với,,343
+ko2vi_VK_9110,ok,"Anh/Chị Trưởng công trình ơi, anh Trưởng công trình ơi...",,1304
+ko2vi_VK_9141,ok,"Vâng, tôi sẽ cho anh biết.",,467
+ko2vi_VK_9191,ok,Chúc may mắn nhé.,,285
+ko2vi_VK_9206,ok,Tôi bị say sóng ạ.,,301
+ko2vi_VK_9279,ok,Nước nóng ở đâu ạ?,,343
+ko2vi_VK_9335,ok,Vé tàu ở đâu ạ?,,329
+ko2vi_VK_9371,ok,Cho tôi mang bữa sáng đến phòng được không ạ?,,484
+ko2vi_VK_9419,ok,Thú vị không?,,283
+ko2vi_VK_9598,ok,Từ Seoul đến Ho Chi Minh mất khoảng năm tiếng.,,482
+ko2vi_VK_9619,ok,Chi phí ăn ở là bao nhiêu ạ?,,400
+ko2vi_VK_9620,ok,Xin lỗi đã làm anh đợi một lát.,,469
+ko2vi_VK_9635,ok,Tôi có thể mua vé tham quan được không?,,445
+ko2vi_VK_9660,ok,Tiệm sửa xe đạp ở đâu ạ?,,403
+ko2vi_VK_9661,ok,Bạn thích mùa nào ạ?,,326
+ko2vi_VK_9675,ok,Đây là vàng.,,251
+ko2vi_VK_9688,ok,Xin vui lòng cho tôi biết khoảng bao lâu để đến đây bằng taxi.,,643
+ko2vi_VK_9697,ok,"Tối nay tôi cần chỗ ở, có phòng trống không?",,539
+ko2vi_VK_9706,ok,Có nhà vệ sinh sạch hơn gần đây không ạ?,,483
+ko2vi_VK_9730,ok,"Xin lỗi, không được ạ.",,398
+ko2vi_VK_9738,ok,Anh/Chị đến từ đâu vậy?,,439
+ko2vi_VK_9807,ok,Để đến đó thì phải xuống ở đâu ạ?,,510
+ko2vi_VK_9831,ok,Có thể nói một chút được không ạ?,,470
+ko2vi_VK_9867,ok,Tôi cho bạn cái gì?,,415
+ko2vi_VK_9914,ok,Tôi muốn hoàn tiền.,,424
+ko2vi_VK_9923,ok,Rạp chiếu phim ở đâu ạ?,,521
+ko2vi_VK_9971,ok,Ở đây ạ.,,311
+vi2zh_VM_0223,ok,你看了护照了吗,,478
+vi2zh_VM_0237,ok,我向大家介绍一下，这位是我的学校的教授，这位是我的学校的校长。,,1387
+vi2zh_VM_0244,ok,你上次看过那些公寓了吗,,635
+vi2zh_VM_0370,ok,我游泳一个小时了。,,607
+vi2zh_VM_0383,ok,这次她参加了国外大学的考试这个考试非常难但是她考试得非常好拿到了满分。,,1758
+vi2zh_VM_0430,ok,你还想要别的吗,,572
+vi2zh_VM_0475,ok,我每天都坚持练习一个小时。,,786
+vi2zh_VM_0484,ok,那么一百零一人民币可以吗,,730
+vi2zh_VM_0527,ok,我也会经常上网络看中国电视剧和电影。,,966
+vi2zh_VM_0538,ok,你的包重吗,,508
+vi2zh_VM_0571,ok,在我去上班的时候 她在家上网络聊天和朋友。,,1033
+vi2zh_VM_0621,ok,我看不见你的摩托车。,,677
+vi2zh_VM_0643,ok,飞机快起飞越南了,,606
+vi2zh_VM_0697,ok,你们店有饮料吗?,,594
+vi2zh_VM_0708,ok,为什么她学得这么好,,606
+vi2zh_VM_0751,ok,晚上我回家后，她常常给我讲学校里有趣的事情，她也想知道越南的情况。,,1667
+vi2zh_VM_0815,ok,吃完饭我通常会散散步，偶尔和朋友聊天。,,1211
+vi2zh_VM_0925,ok,昨晚我十二点才睡觉。,,725
+vi2zh_VM_1028,ok,你的车是什么颜色,,543
+vi2zh_VM_1034,ok,您去骑摩托车上学对吗?,,803
+vi2zh_VM_1043,ok,很简单您坐出租车大概五分钟就能到。,,924
+vi2zh_VM_1076,ok,我经常上网设置中文学习资料。,,732
+vi2zh_VM_1149,ok,这是新出的数字相机。,,626
+vi2zh_VM_1173,ok,我大学毕业后会去美国留学。,,795
+vi2zh_VM_1241,ok,以前我是这家公司的员工，现在我是中文老师。,,970
+vi2zh_VM_1245,ok,我正在北科大学学习。,,654
+vi2zh_VM_1328,ok,谢谢您接待我。,,553
+vi2zh_VM_1455,ok,我从超市出来后去看了一个朋友，她去购物中心。,,1240
+vi2zh_VM_1475,ok,每天早上七点多我才起床 所以通常没有时间吃个早饭喝杯牛奶然后去上学。,,1835
+vi2zh_VM_1482,ok,你习惯在这里的生活吗,,547
+vi2zh_VM_1506,ok,学校里有一个邮局，你可以去那里寄信、买邮票，也可以寄放一些物品。,,1684
+vi2zh_VM_1639,ok,今晚我去了书店买了两本汉译词典。,,1037
+vi2zh_VM_1698,ok,你的学校在越南是吗?,,647
+vi2zh_VM_1730,ok,明天我一个朋友来越南旅游我得去机场接她所以不能跟朋友一起去。,,1444
+vi2zh_VM_1966,ok,那个中文书她借给你了你看了没,,918
+vi2zh_VM_1985,ok,今天有人来找你。,,621
+vi2zh_VM_1989,ok,今晚有跳舞的派对我们一起去跳舞玩玩。,,1198
+vi2zh_VM_2046,ok,她写汉字不太好。,,640
+vi2zh_VM_2114,ok,她睡了多久了?,,601
+vi2zh_VM_2129,ok,休息的时候我通常会喝一杯咖啡或者吃点东西。,,1077
+vi2zh_VM_2461,ok,你听录音多久了,,582
+vi2zh_VM_2584,ok,买到票了告诉我一声,,628
+vi2zh_VM_2635,ok,我感到很孤独 所以经常想她。,,805
+vi2zh_VM_2670,ok,你们公司有多少员工？,,550
+vi2zh_VM_2675,ok,她感冒了，今天下午不能来上课了。,,1023
+vi2zh_VM_2697,ok,你昨晚做作业了吗,,560
+vi2zh_VM_2711,ok,请你明天晚上来我办公室，我有事想跟你说。,,1112
+vi2zh_VM_2738,ok,已经有三年没见我老婆了,,714
+vi2zh_VM_2759,ok,他们都很好。,,496
+vi2zh_VM_2987,ok,她是哪个国家的？,,507
+vi2zh_VM_3007,ok,我问老师是不是每天都去上课,,777
+vi2zh_VM_3185,ok,你做作业了吗,,484
+vi2zh_VM_3528,ok,她听完就很高兴。,,614
+vi2zh_VM_3595,ok,今晚我才在河内酒店吃饭。,,827
+vi2zh_VM_3628,ok,她吃了一些鱼和牛肉。,,656
+vi2zh_VM_3695,ok,去越南的路上你累吗,,644
+vi2zh_VM_3775,ok,我前面是我的老师。,,566
+vi2zh_VM_3899,ok,非常好吃。,,411
+vi2zh_VM_3937,ok,你们要吃几碗鸡汤？,,668
+vi2zh_VM_3984,ok,先生这些白色的东西是什么呢,,681
+vi2zh_VM_4040,ok,你练气功好几年了?,,674
+vi2zh_VM_4079,ok,昨天我有个急事。,,560
+vi2zh_VM_4094,ok,一架新飞机来了。,,599
+vi2zh_VM_4114,ok,今天下午我们有中文课。,,627
+vi2zh_VM_4238,ok,他一定是我的医生。,,514
+vi2zh_VM_4265,ok,她得去医院检查身体所以请我代她请假。,,920
+vi2zh_VM_4442,ok,你哥是哪里买了这个手机号码的,,698
+vi2zh_VM_4450,ok,你昨天吃了什么？,,515
+vi2zh_VM_4565,ok,我今天早上八点到酒店，九点才到。,,846
+vi2zh_VM_4602,ok,这些衣服我还没弄完呢,,564
+vi2zh_VM_4630,ok,我先去越南再从越南去北京。,,687
+vi2zh_VM_4635,ok,今天她会出去吗,,504
+vi2zh_VM_4658,ok,去购物中心怎么去呢?,,622
+vi2zh_VM_4761,ok,当然我非常想和你一起跳舞。,,757
+vi2zh_VM_4870,ok,明天是星期天，开车的人肯定会很拥挤，我们早点去吧，七点半怎么样？,,1593
+vi2zh_VM_4874,ok,你为什么跑得这么快,,550
+vi2zh_VM_4984,ok,我们公司是一家国际贸易公司。,,692
+vi2zh_VM_4999,ok,你给她的手机打个电话。,,706
+vi2zh_VM_5021,ok,你想要喝点咖啡吗,,579
+vi2zh_VM_5073,ok,你每天都这么早起床吗,,623
+vi2zh_VM_5101,ok,我们现在学的一些词汇有超过六千个词。,,1007
+vi2zh_VM_5201,ok,吃牛肉面后我人出了很多汗，她说出汗可能会不会发烧。,,1459
+vi2zh_VM_5224,ok,每年都有很多学生来中国学习中文。,,777
+vi2zh_VM_5274,ok,我在北京大学学习了两年。,,618
+vi2zh_VM_5294,ok,明天我不能去超市 我得去机场接她。,,891
+vi2zh_VM_5308,ok,我向她介绍我们国家的文化。,,744
+vi2zh_VM_5351,ok,周日你早起吗,,581
+vi2zh_VM_5382,ok,午饭吃完我通常会回宿舍看书一会儿或者听点音乐。,,1224
+vi2zh_VM_5408,ok,学中文相对难但很有趣。,,632
+vi2zh_VM_5432,ok,他是我父亲的朋友 他是医生。,,675
+vi2zh_VM_5471,ok,去河内大学怎么去 那个不是越南人不知道的,,1124
+vi2zh_VM_5573,ok,我闲的时候通常看电视或者玩电脑。,,833
+vi2zh_VM_5652,ok,让我再问一下，等一下再算。,,773
+vi2zh_VM_5699,ok,我已经注册了。,,435
+vi2zh_VM_5719,ok,今天上课老师让我们说一下自己的爱好。,,799
+vi2zh_VM_5912,ok,你见过我的中文老师了吗,,597
+vi2zh_VM_5919,ok,你学英语很厉害 我想你能听懂。,,813
+vi2zh_VM_5942,ok,我每天下午都去健身房锻炼身体。,,800
+vi2zh_VM_5982,ok,我住在北京两年了。,,572
+vi2zh_VM_5987,ok,我想买四斤苹果。,,577
+vi2zh_VM_6021,ok,你们在哪里学中文的,,538
+vi2zh_VM_6064,ok,回家的路上我非常想她。,,716
+vi2zh_VM_6100,ok,你学在哪里？,,472
+vi2zh_VM_6143,ok,明天晚上我们有个圣诞派对 你也来参加吧,,1069
+vi2zh_VM_6147,ok,你住在北 consistently bao lâu rồi?,,655
+vi2zh_VM_6179,ok,休息的时候你通常做什么,,533
+vi2zh_VM_6250,ok,周六她邀请我去看她家玩，然后品尝她亲手做的菜。,,1262
+vi2zh_VM_6262,ok,下学课完我就会去跳舞。,,620
+vi2zh_VM_6376,ok,你看了这部电影吗,,449
+vi2zh_VM_6385,ok,已经很晚了我们快回家吧,,648
+vi2zh_VM_6526,ok,这趟车去北京大学对吗?,,693
+vi2zh_VM_6546,ok,我到银行取钱完会开车来接你。,,900
+vi2zh_VM_6579,ok,天安门在中国。,,533
+vi2zh_VM_6593,ok,明天吃完饭我去找她。,,662
+vi2zh_VM_6653,ok,您买了车好几年前了？,,637
+vi2zh_VM_6721,ok,明天我不会去银行取钱。,,605
+vi2zh_VM_6816,ok,他们俩都是美国留学生。,,420
+vi2zh_VM_6957,ok,你最近进步很快。,,344
+vi2zh_VM_6997,ok,检查结果了吗,,283
+vi2zh_VM_7082,ok,我的作业做完了，但是课本还没读熟呢。,,647
+vi2zh_VM_7194,ok,我感觉听起来很困难，你们学听一次是听不懂我的，要听好几次才能听懂。,,1099
+vi2zh_VM_7195,ok,你什么时候回来,,284
+vi2zh_VM_7215,ok,那就是越南博物馆医院这个行李箱重多少？,,607
+vi2zh_VM_7221,ok,我和她今晚要去河内酒店跳舞。,,583
+vi2zh_VM_7327,ok,你有没有姐姐,,275
+vi2zh_VM_7396,ok,她来了吗?,,342
+vi2zh_VM_7427,ok,她会说中文也可以。,,387
+vi2zh_VM_7507,ok,听说卷是越南的著名菜。,,504
+vi2zh_VM_7523,ok,周日我们去看看衣服怎么样,,433
+vi2zh_VM_7636,ok,我不知道我老师的手机号码是多少。,,526
+vi2zh_VM_7657,ok,每周六三点你起床还是七点?,,544
+vi2zh_VM_7703,ok,这条河水很干净。,,384
+vi2zh_VM_7747,ok,我以前去那家米饭馆吃过饭。,,544
+vi2zh_VM_7787,ok,你这个做不对。,,324
+vi2zh_VM_7843,ok,今晚吃完饭我去看电视。,,489
+vi2zh_VM_7854,ok,我买了两个电影票想邀请你一起去看电影。,,661
+vi2zh_VM_7870,ok,我家有两个孩子，一个女孩子一个男孩子。,,638
+vi2zh_VM_7998,ok,老师让我说我非常喜欢中国书法 老师感到非常惊讶。,,807
+vi2zh_VM_8069,ok,我妹妹在医院工作，我姐姐在银行工作。,,634
+vi2zh_VM_8088,ok,我有点想你。,,320
+vi2zh_VM_8116,ok,你看她写汉字怎么了,,420
+vi2zh_VM_8131,ok,你喜欢吃越南菜还是中国菜,,461
+vi2zh_VM_8316,ok,昨天我姐姐来看了老师。,,442
+vi2zh_VM_8325,ok,回到宿舍的时候，她感到很不舒服，我陪她一起去医院检查。,,974
+vi2zh_VM_8351,ok,你游泳多久了,,325
+vi2zh_VM_8379,ok,今天我们都很累。,,360
+vi2zh_VM_8392,ok,我觉得北极地区气候非常干燥。,,498
+vi2zh_VM_8473,ok,请等一下，她马上就到。,,468
+vi2zh_VM_8541,ok,我有点点中文。,,349
+vi2zh_VM_8608,ok,我们公司有大约一百五十名员工。,,529
+vi2zh_VM_8630,ok,八年太短了，我想再延长两年。,,617
+vi2zh_VM_8655,ok,从我家到你家有堵车吗,,508
+vi2zh_VM_8677,ok,周围环境非常好。,,360
+vi2zh_VM_8725,ok,我是她的老师 我找她有点事。,,483
+vi2zh_VM_8830,ok,坐车去了吗 我从来没来接你啊,,635
+vi2zh_VM_8882,ok,对不起，让您等久了。,,476
+vi2zh_VM_8924,ok,我哥哥知道她朋友住在哪儿吗,,495
+vi2zh_VM_8989,ok,我觉得这个计划不差，我们就这样做吧。,,601
+vi2zh_VM_9007,ok,我每天下午四点通常去运动场跑步打篮球六点回来宿舍洗澡、打扫衣服。,,1106
+vi2zh_VM_9169,ok,再见书。,,336
+vi2zh_VM_9318,ok,明天有代表团来越南旅游，所以明天你能帮我做一下翻译吗？,,914
+vi2zh_VM_9374,ok,我们已经学到第十六课了。,,493
+vi2zh_VM_9510,ok,检查完之后医生说不是我肠炎 只是消化不太好。,,791
+vi2zh_VM_9536,ok,我从家到公园，她从公园到公司。,,598
+vi2zh_VM_9540,ok,我跳了两个小时。,,370
+vi2zh_VM_9568,ok,今天上课老师问大家毕业后打算做什么？,,613
+vi2zh_VM_9577,ok,她很像中国人。,,379
+vi2zh_VM_9612,ok,我刚学了中文我不会说中文。,,513
+vi2zh_VM_9686,ok,这些句子你翻译得对。,,417
+vi2zh_VM_9705,ok,还没有到。,,328
+vi2zh_VM_9783,ok,你看了多久了？,,355
+vi2zh_VM_9841,ok,老师教我们听力和口语。,,462
+vi2zh_VM_9853,ok,请问您知道越南国家博物馆在哪里吗？,,597
+vi2zh_VM_9891,ok,拍到那栋楼了吗,,369
+vi2zh_VM_9894,ok,请打开电脑看一下你新买的盘子。,,597
+vi2zh_VM_9953,ok,你觉得昨晚的电影怎么样,,406
+zh2vi_VM_0223,ok,Anh có mang hộ chiếu không?,,348
+zh2vi_VM_0237,ok,"Tôi xin giới thiệu với mọi người, đây là giáo sư của trường chúng ta, đây là hiệu trưởng của trường chúng ta.",,1015
+zh2vi_VM_0244,ok,Lần trước bạn đã xem mấy căn hộ nào rồi?,,492
+zh2vi_VM_0370,ok,Tôi đi dạo một tiếng rồi.,,388
+zh2vi_VM_0383,ok,"Lần này anh ấy tham gia kỳ thi đại học ở nước ngoài, kỳ thi này rất khó, nhưng anh ấy đã thi rất tốt, đạt điểm tuyệt đối.",,1235
+zh2vi_VM_0430,ok,Bạn còn muốn cái gì nữa không?,,371
+zh2vi_VM_0475,ok,Tôi mỗi ngày đều kiên trì luyện tập một tiếng.,,502
+zh2vi_VM_0484,ok,"Vậy một trăm linh một tệ nhé, được không?",,478
+zh2vi_VM_0527,ok,Tôi cũng thường xuyên lướt mạng xem phim và chương trình truyền hình Trung Quốc chất lượng cao.,,755
+zh2vi_VM_0538,ok,Cái vali của anh nặng không?,,434
+zh2vi_VM_0571,ok,"Khi tôi đi làm, anh ấy ở nhà lướt mạng nói chuyện với bạn bè.",,727
+zh2vi_VM_0621,ok,Tôi không thấy chiếc xe mô tô của anh.,,512
+zh2vi_VM_0643,ok,Máy bay đi Việt Nam sắp cất cánh rồi.,,514
+zh2vi_VM_0697,ok,Cửa hàng của các bạn có đồ uống không?,,516
+zh2vi_VM_0708,ok,Sao anh ấy học giỏi vậy?,,417
+zh2vi_VM_0751,ok,"Tối về nhà, anh ấy thường kể cho tôi nghe những chuyện thú vị ở trường, anh ấy cũng rất muốn biết tình hình ở Việt Nam.",,1326
+zh2vi_VM_0815,ok,"Ăn cơm xong, tôi thường đi dạo một lát, thỉnh thoảng lại nói chuyện với bạn bè.",,1120
+zh2vi_VM_0925,ok,Tối qua tôi mới mười hai giờ mới ngủ.,,741
+zh2vi_VM_1034,ok,Anh đi xe máy đi học đi,,561
+zh2vi_VM_1043,ok,"Đơn giản thôi, anh ngồi taxi khoảng năm phút là tới rồi.",,977
+zh2vi_VM_1076,ok,Tôi thường xuyên lên mạng tìm tài liệu học tiếng Trung.,,867
+zh2vi_VM_1149,ok,Đây là chiếc máy ảnh kỹ thuật số mới nhất.,,812
+zh2vi_VM_1173,ok,Sau khi tốt nghiệp đại học tôi sẽ đi du học ở Mỹ.,,970
+zh2vi_VM_1241,ok,"Trước đây tôi là nhân viên của công ty này, bây giờ tôi là giáo viên tiếng Trung.",,1296
+zh2vi_VM_1245,ok,Tôi học ở Đại học Bắc Kinh.,,650
+zh2vi_VM_1328,ok,Cảm ơn anh đã đến đón tôi.,,691
+zh2vi_VM_1455,ok,"Sau khi ra siêu thị, tôi đi thăm một người bạn, anh ấy đi trung tâm thương mại rồi.",,1404
+zh2vi_VM_1475,ok,"Mỗi sáng hơn bảy giờ tôi mới dậy, nên thường không có thời gian ăn sáng, uống một ly sữa rồi đi học luôn.",,1803
+zh2vi_VM_1482,ok,Bạn quen với cuộc sống như thế nào?,,698
+zh2vi_VM_1506,ok,"Trong trường có một bưu điện, bạn có thể đến đó gửi thư, mua tem, hoặc gửi đồ đạc.",,1625
+zh2vi_VM_1639,ok,Tối nay tôi đi hiệu sách mua hai cuốn từ điển Hán Lệ.,,1101
+zh2vi_VM_1698,ok,Trường của bạn ở Việt Nam phải không?,,723
+zh2vi_VM_1730,ok,"Ngày mai một người bạn của tôi đến Việt Nam du lịch, tôi phải đến sân bay đón anh ấy, nên không thể đi cùng với bạn được.",,1948
+zh2vi_VM_1966,ok,"Quyển sách tiếng Trung anh cho bạn mượn, bạn đọc xong chưa?",,1009
+zh2vi_VM_1985,ok,Hôm nay có người đến tìm anh.,,680
+zh2vi_VM_1989,ok,"Tối nay trường có tiệc nhảy, chúng ta đi nhảy một chút đi, chơi một chút đi.",,1334
+zh2vi_VM_2046,ok,Chữ Hán của anh ấy viết không tốt.,,679
+zh2vi_VM_2114,ok,Anh ấy ngủ được bao lâu rồi?,,584
+zh2vi_VM_2129,ok,"Khi nghỉ ngơi, tôi thường uống một ly cà phê hoặc ăn chút gì đó.",,1147
+zh2vi_VM_2461,ok,Anh nghe đoạn ghi âm đó bao lâu rồi?,,750
+zh2vi_VM_2584,ok,Sau khi bạn mua vé thì báo cho tôi biết nhé.,,851
+zh2vi_VM_2635,ok,"Tôi cảm thấy rất cô đơn, nên thường nghĩ về anh ấy.",,895
+zh2vi_VM_2670,ok,Công ty các bạn có bao nhiêu nhân viên?,,638
+zh2vi_VM_2675,ok,"Anh ấy bị cảm rồi, chiều nay không thể đến lớp được.",,862
+zh2vi_VM_2697,ok,Tối qua bạn làm bài tập chưa?,,645
+zh2vi_VM_2711,ok,"Ngày mai tối anh qua văn phòng của tôi nhé, tôi có chuyện muốn nói với anh.",,1518
+zh2vi_VM_2738,ok,"Ba năm không gặp, anh vẫn vậy.",,708
+zh2vi_VM_2759,ok,Họ đều khỏe mạnh cả.,,588
+zh2vi_VM_2987,ok,Anh ấy người nước nào?,,491
+zh2vi_VM_3007,ok,Tôi hỏi giáo viên có phải là học buổi chiều mỗi ngày không ạ?,,976
+zh2vi_VM_3185,ok,Bạn làm bài tập chưa?,,511
+zh2vi_VM_3528,ok,Tôi thấy thật đáng tiếc.,,536
+zh2vi_VM_3595,ok,Tối nay tôi mới đến khách sạn Hà Nội.,,751
+zh2vi_VM_3628,ok,Anh ấy ăn một ít cá và thịt bò.,,750
+zh2vi_VM_3695,ok,"Trên đường đến Việt Nam, anh mệt không?",,740
+zh2vi_VM_3775,ok,Trước đó là thầy của tôi.,,571
+zh2vi_VM_3899,ok,Ngon quá,,417
+zh2vi_VM_3937,ok,Mọi người muốn uống bao nhiêu tô canh trứng ạ?,,844
+zh2vi_VM_3984,ok,"Anh/Chị ơi, mấy cái đồ màu trắng này là gì ạ?",,989
+zh2vi_VM_4040,ok,Anh/Chị đã luyện khí công mấy năm rồi?,,780
+zh2vi_VM_4079,ok,Sáng hôm qua tôi có việc gấp.,,674
+zh2vi_VM_4094,ok,Một tiếng sau máy bay mới đến.,,619
+zh2vi_VM_4114,ok,Chiều nay chúng ta có lớp tiếng Trung.,,636
+zh2vi_VM_4238,ok,Anh ấy là bác sĩ của tôi.,,561
+zh2vi_VM_4265,ok,"Anh ấy phải đi bệnh viện khám bệnh, nên nhờ tôi xin nghỉ phép cho anh ấy.",,1123
+zh2vi_VM_4442,ok,Anh trai bạn mua số điện thoại này ở đâu vậy?,,719
+zh2vi_VM_4450,ok,Hôm qua bạn ăn gì vậy?,,564
+zh2vi_VM_4565,ok,"Hôm nay tôi đi khách sạn, xe dừng một chút rồi đến nơi.",,964
+zh2vi_VM_4602,ok,Tôi chưa giặt xong mấy bộ quần áo này.,,810
+zh2vi_VM_4630,ok,"Tôi đi Việt Nam trước, rồi từ Việt Nam đi Bắc Kinh.",,886
+zh2vi_VM_4635,ok,Hôm nay anh ấy ra ngoài rồi à?,,633
+zh2vi_VM_4658,ok,Đi trung tâm thương mại thì sao?,,539
+zh2vi_VM_4761,ok,Tất nhiên là tôi rất muốn nhảy với bạn rồi.,,753
+zh2vi_VM_4870,ok,"Ngày mai là thứ Bảy, chắc chắn sẽ có nhiều người đi xe, chúng ta đi sớm đi, bảy giờ rưỡi thì sao?",,1812
+zh2vi_VM_4874,ok,Sao anh chạy nhanh vậy?,,514
+zh2vi_VM_4984,ok,Công ty chúng tôi là công ty thương mại quốc tế.,,719
+zh2vi_VM_4999,ok,Anh gọi điện cho tôi đi.,,526
+zh2vi_VM_5021,ok,Bạn muốn uống cà phê không?,,566
+zh2vi_VM_5073,ok,Anh/Chị dậy sớm thế mỗi ngày à?,,671
+zh2vi_VM_5101,ok,Hiện tại chúng ta đã học khoảng hơn sáu nghìn từ.,,846
+zh2vi_VM_5201,ok,"Ăn xong mì bò, tôi đổ mồ hôi, anh ấy nói đổ mồ hôi có thể sẽ không bị sốt nữa.",,1769
+zh2vi_VM_5224,ok,Năm nào cũng có rất nhiều sinh viên quốc tế đến Trung Quốc học tiếng Trung.,,1065
+zh2vi_VM_5274,ok,Tôi đã học hai năm ở Đại học Bắc Kinh rồi.,,713
+zh2vi_VM_5294,ok,"Ngày mai tôi không đi siêu thị nữa, tôi phải đến sân bay đón anh ấy.",,860
+zh2vi_VM_5308,ok,Tôi giới thiệu cho anh ấy về văn hóa nước nhà của chúng tôi.,,695
+zh2vi_VM_5351,ok,Hôm Chủ nhật bạn dậy sớm không?,,529
+zh2vi_VM_5382,ok,"Trưa ăn xong, tôi thường về ký túc xá đọc sách một lát hoặc nghe nhạc.",,1006
+zh2vi_VM_5408,ok,"Học tiếng Trung thì hơi khó, nhưng mà rất thú vị.",,811
+zh2vi_VM_5432,ok,"Anh ấy là bạn của bố tôi, anh ấy là bác sĩ.",,734
+zh2vi_VM_5471,ok,"Đi Đại học Hà Nội đi bằng cách nào ạ? Người đó không biết, vì không phải người Việt Nam.",,1217
+zh2vi_VM_5573,ok,Thời gian rảnh tôi thường xem TV hoặc chơi máy tính.,,717
+zh2vi_VM_5652,ok,"Tôi hỏi lại anh ấy, tôi hỏi lại anh ấy, anh ấy có đi không?",,961
+zh2vi_VM_5699,ok,Tôi đã đăng ký rồi.,,461
+zh2vi_VM_5719,ok,"Hôm nay lúc học, giáo viên bảo chúng tôi nói về sở thích của mình.",,1094
+zh2vi_VM_5912,ok,Bạn đã gặp giáo viên tiếng Trung của tôi chưa?,,813
+zh2vi_VM_5919,ok,"Anh/Chị tiếng Anh giỏi quá, tôi muốn anh hiểu được.",,1014
+zh2vi_VM_5942,ok,Mỗi buổi chiều tôi đều đi tập thể dục ở sân.,,770
+zh2vi_VM_5982,ok,Tôi đã ở Bắc Kinh hai năm rồi.,,632
+zh2vi_VM_5987,ok,Tôi muốn mua bốn cân táo.,,581
+zh2vi_VM_6021,ok,Mọi người học tiếng Trung ở đâu vậy?,,612
+zh2vi_VM_6064,ok,"Trên đường về nhà, tôi rất nhớ anh ấy.",,707
+zh2vi_VM_6100,ok,Các bạn học ở đâu vậy?,,543
+zh2vi_VM_6143,ok,"Tối mai chúng ta có một buổi trà đạo nhạc, bạn cũng đến tham gia đi.",,1232
+zh2vi_VM_6147,ok,Anh/Chị đã ở Bắc Kinh bao lâu rồi?,,787
+zh2vi_VM_6179,ok,Khi nghỉ ngơi thì bạn thường làm gì?,,656
+zh2vi_VM_6250,ok,"Hôm thứ Bảy, anh ấy mời tôi đến nhà anh ấy chơi, rồi thưởng thức món Việt Nam do anh ấy tự tay làm.",,1632
+zh2vi_VM_6262,ok,Tôi học xong là đi nhảy múa.,,608
+zh2vi_VM_6376,ok,Bạn đã xem bộ phim này chưa?,,562
+zh2vi_VM_6385,ok,"Đã muộn rồi, chúng ta về nhà thôi.",,774
+zh2vi_VM_6526,ok,Chuyến xe này đi Đại học Bắc Kinh phải không?,,720
+zh2vi_VM_6546,ok,Tôi đi ngân hàng đổi tiền xong rồi lái xe đón mẹ.,,845
+zh2vi_VM_6579,ok,Đình công Thiên An Môn ở Trung Quốc.,,682
+zh2vi_VM_6593,ok,Ngày mai tôi ăn cơm xong sẽ đi tìm anh ấy.,,737
+zh2vi_VM_6653,ok,Anh lái xe bao nhiêu năm rồi?,,515
+zh2vi_VM_6721,ok,Ngày mai tôi không đi ngân hàng rút tiền.,,581
+zh2vi_VM_6816,ok,Hai người họ đều là sinh viên quốc tế người Mỹ.,,735
+zh2vi_VM_6957,ok,Gần đây bạn tiến bộ nhanh quá.,,521
+zh2vi_VM_6997,ok,Kết quả xét nghiệm ra chưa ạ?,,502
+zh2vi_VM_7082,ok,"Bài tập của tôi làm xong rồi, bài đọc còn chưa đọc thuộc lắm.",,797
+zh2vi_VM_7194,ok,"Tôi thấy nghe khó quá, các bạn nghe một lần là hiểu rồi, tôi nghe hai ba lần mới hiểu được.",,1248
+zh2vi_VM_7195,ok,Khi nào bạn về?,,418
+zh2vi_VM_7215,ok,Cái vali đó nặng bao nhiêu?,,545
+zh2vi_VM_7221,ok,Tuần trước tôi và anh ấy đã đi nhảy ở khách sạn ở Hà Nội.,,816
+zh2vi_VM_7327,ok,Bạn có chị gái không?,,426
+zh2vi_VM_7396,ok,Anh ấy đến chưa?,,421
+zh2vi_VM_7427,ok,Tiếng Trung của anh ấy nói cũng được đấy.,,711
+zh2vi_VM_7507,ok,Nghe nói chả giò là món ăn nổi tiếng ở Việt Nam.,,973
+zh2vi_VM_7523,ok,Chủ nhật chúng ta đi xem quần áo thế nào nhé.,,899
+zh2vi_VM_7636,ok,Tôi không biết số điện thoại của giáo viên là bao nhiêu.,,852
+zh2vi_VM_7657,ok,Mỗi ngày anh dậy lúc sáu rưỡi hay bảy giờ?,,839
+zh2vi_VM_7703,ok,Nước con sông này rất sạch.,,486
+zh2vi_VM_7747,ok,Tôi đã đi nhà hàng đó ăn cơm rồi.,,588
+zh2vi_VM_7787,ok,Bài toán này bạn làm sai rồi.,,501
+zh2vi_VM_7843,ok,Tối nay tôi ăn cơm xong sẽ xem TV.,,597
+zh2vi_VM_7854,ok,"Tôi mua hai vé xem phim, anh xem phim đi.",,670
+zh2vi_VM_7870,ok,"Nhà tôi có hai người, người lớn là con gái, người nhỏ là con trai.",,1015
+zh2vi_VM_7998,ok,"Cô giáo bảo tôi nói trước, tôi nói tôi cực kỳ thích thư pháp Trung Quốc, cô giáo thấy rất ngạc nhiên.",,1500
+zh2vi_VM_8036,ok,"Múa rối nước Việt Nam rất thú vị, sau này tôi còn muốn đi xem nữa.",,1193
+zh2vi_VM_8069,ok,"Em gái tôi làm việc ở bệnh viện, chị gái tôi làm việc ở ngân hàng.",,1153
+zh2vi_VM_8088,ok,Tôi hơi nhớ bạn.,,473
+zh2vi_VM_8116,ok,Anh xem chữ Hán của anh ấy viết thế nào?,,786
+zh2vi_VM_8131,ok,Bạn thích ăn món Việt Nam hay món Trung Quốc hơn?,,732
+zh2vi_VM_8316,ok,Hôm qua chị gái tôi đi nhà cô giáo rồi.,,739
+zh2vi_VM_8325,ok,"Khi về ký túc xá, anh ấy cảm thấy không khỏe, tôi đi cùng anh ấy đến bệnh viện khám bệnh.",,1421
+zh2vi_VM_8351,ok,Bạn bơi được bao lâu rồi?,,593
+zh2vi_VM_8379,ok,Hôm nay chúng ta đều rất mệt.,,654
+zh2vi_VM_8392,ok,Tôi thấy khí hậu ở Bắc Kinh rất khô.,,634
+zh2vi_VM_8473,ok,"Anh đợi một chút nhé, anh ấy sẽ đến ngay.",,772
+zh2vi_VM_8541,ok,Tôi có thể nói một chút tiếng Trung.,,627
+zh2vi_VM_8608,ok,Công ty chúng tôi khoảng một trăm năm mươi nhân viên.,,894
+zh2vi_VM_8630,ok,"Tám năm là quá ngắn, tôi muốn kéo dài thêm hai năm nữa.",,999
+zh2vi_VM_8655,ok,Từ nhà tôi đến nhà bạn rất xa.,,610
+zh2vi_VM_8677,ok,Môi trường xung quanh đây rất tốt.,,586
+zh2vi_VM_8725,ok,"Tôi là giáo viên của anh ấy, tôi tìm anh ấy có chút chuyện.",,985
+zh2vi_VM_8830,ok,"Đi xe đi, ba giờ chiều tôi đón bạn nhé.",,767
+zh2vi_VM_8882,ok,"Xin lỗi, đã để anh đợi lâu rồi.",,669
+zh2vi_VM_8924,ok,Anh trai tôi biết bạn bè anh ấy ở đâu.,,654
+zh2vi_VM_8989,ok,"Tôi thấy kế hoạch này hay đấy, mình cứ làm như vậy đi.",,875
+zh2vi_VM_9007,ok,"Mỗi chiều bốn giờ, tôi thường đến sân tập rèn luyện sức khỏe, chạy bộ, chơi bóng. Bảy giờ tối về ký túc xá tắm rửa, giặt quần áo.",,2357
+zh2vi_VM_9169,ok,Tắt sách lại đi.,,487
+zh2vi_VM_9318,ok,"Ngày mai có một đoàn đại biểu đi du lịch Việt Nam, nên ngày mai bạn giúp tôi đi phiên dịch cho họ nhé.",,1318
+zh2vi_VM_9374,ok,Chúng ta đã học đến bài mười sáu rồi.,,770
+zh2vi_VM_9510,ok,"Kiểm tra xong bác sĩ nói tôi không bị viêm ruột, chỉ là rối loạn tiêu hóa thôi.",,1195
+zh2vi_VM_9536,ok,"Tôi đi từ nhà đến công viên, anh ấy đi đến công ty.",,923
+zh2vi_VM_9540,ok,Tôi đã nhảy hai tiếng rồi.,,532
+zh2vi_VM_9568,ok,"Hôm nay lúc học, giáo viên hỏi mọi người sau khi tốt nghiệp dự định làm gì?",,1006
+zh2vi_VM_9577,ok,"Anh ấy nói tiếng Trung rất tốt, giống như người Trung Quốc vậy.",,836
+zh2vi_VM_9612,ok,"Tôi mới học tiếng Trung, tôi không nói được tiếng Trung.",,814
+zh2vi_VM_9686,ok,Mấy câu này bạn dịch đúng rồi.,,637
+zh2vi_VM_9698,ok,Anh học tiếng Trung được mấy năm rồi?,,608
+zh2vi_VM_9705,ok,Vẫn chưa tới.,,421
+zh2vi_VM_9783,ok,Anh xem tivi bao lâu rồi?,,616
+zh2vi_VM_9841,ok,Cô Ngô dạy chúng tôi kỹ năng nghe và nói.,,747
+zh2vi_VM_9853,ok,"Xin hỏi, bạn có biết bảo tàng Việt Nam ở đâu không?",,852
+zh2vi_VM_9891,ok,Tòa nhà đó có chụp được không?,,652
+zh2vi_VM_9894,ok,"Mở máy tính ra, xem cái đĩa phim mới mua của bạn đi.",,964
+zh2vi_VM_9953,ok,Anh thấy bộ phim đó thế nào?,,508

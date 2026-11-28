@@ -1,0 +1,7 @@
+vn.cabin.translate.app-pngs-0 /Users/ngocmx/CabinTranslation/edge/android-app-eval/app/build/generated/res/pngs/release
+vn.cabin.translate.app-resValues-1 /Users/ngocmx/CabinTranslation/edge/android-app-eval/app/build/generated/res/resValues/release
+vn.cabin.translate.app-packageReleaseResources-2 /Users/ngocmx/CabinTranslation/edge/android-app-eval/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+vn.cabin.translate.app-packageReleaseResources-3 /Users/ngocmx/CabinTranslation/edge/android-app-eval/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+vn.cabin.translate.app-release-4 /Users/ngocmx/CabinTranslation/edge/android-app-eval/app/build/intermediates/merged_res/release/mergeReleaseResources
+vn.cabin.translate.app-main-5 /Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/res
+vn.cabin.translate.app-release-6 /Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/release/res

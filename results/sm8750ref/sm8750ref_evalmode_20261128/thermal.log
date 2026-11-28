@@ -1,0 +1,16 @@
+t=2 rows=0 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 0 | CPU1=68.3 CPU0=69.9 CPU6=73.7 CPU5=67.9 CPU7=76.0 CPU4=69.1 CPU3=66.4 CPU2=67.5 skin=43.411 
+t=43 rows=61 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 0 | CPU1=72.6 CPU0=70.6 CPU6=69.9 CPU5=72.2 CPU7=70.2 CPU4=70.6 CPU3=71.8 CPU2=70.2 skin=44.893 
+t=83 rows=123 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 0 | CPU1=72.6 CPU0=72.9 CPU6=67.2 CPU5=72.2 CPU7=67.5 CPU4=73.3 CPU3=71.8 CPU2=70.2 skin=46.077 
+t=123 rows=169 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 0 | CPU1=75.3 CPU0=72.6 CPU6=70.6 CPU5=75.3 CPU7=71.4 CPU4=72.2 CPU3=74.5 CPU2=71.8 skin=47.028 
+t=164 rows=223 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 0 | CPU1=76.4 CPU0=76.4 CPU6=76.8 CPU5=76.0 CPU7=78.0 CPU4=76.0 CPU3=74.5 CPU2=75.3 skin=47.8 
+t=204 rows=302 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 1 | CPU1=74.1 CPU0=71.8 CPU6=70.2 CPU5=73.7 CPU7=70.6 CPU4=71.8 CPU3=73.3 CPU2=71.8 skin=48.446 
+t=243 rows=383 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 2 | CPU1=77.2 CPU0=77.6 CPU6=82.6 CPU5=76.4 CPU7=75.7 CPU4=76.4 CPU3=75.3 CPU2=74.5 skin=49.099 
+t=283 rows=476 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 2 | CPU1=77.2 CPU0=76.0 CPU6=82.2 CPU5=76.0 CPU7=84.1 CPU4=77.2 CPU3=74.5 CPU2=74.5 skin=49.701 
+t=323 rows=559 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 3 | CPU1=79.5 CPU0=81.4 CPU6=88.0 CPU5=78.4 CPU7=92.3 CPU4=80.7 CPU3=76.8 CPU2=79.5 skin=50.034 
+t=361 rows=606 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 3 | CPU1=69.9 CPU0=70.6 CPU6=66.8 CPU5=69.5 CPU7=67.5 CPU4=70.6 CPU3=68.7 CPU2=69.5 skin=49.215 
+t=401 rows=661 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 3 | CPU1=71.0 CPU0=68.3 CPU6=66.8 CPU5=71.4 CPU7=67.2 CPU4=68.3 CPU3=70.6 CPU2=68.3 skin=48.986 
+t=441 rows=734 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 3 | CPU1=74.1 CPU0=72.2 CPU6=69.5 CPU5=74.1 CPU7=69.9 CPU4=72.6 CPU3=73.3 CPU2=72.2 skin=50.104 
+t=479 rows=778 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 3 | CPU1=64.8 CPU0=64.5 CPU6=62.5 CPU5=64.5 CPU7=62.9 CPU4=64.1 CPU3=64.5 CPU2=64.5 skin=49.709 
+t=518 rows=828 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 3 | CPU1=66.8 CPU0=66.4 CPU6=96.5 CPU5=66.0 CPU7=96.9 CPU4=66.0 CPU3=65.2 CPU2=65.2 skin=49.427 
+t=557 rows=878 |   AC powered: false   USB powered: false   level: 100   temperature: 380  | Thermal Status: 3 | CPU1=65.6 CPU0=64.5 CPU6=63.3 CPU5=64.8 CPU7=62.9 CPU4=64.1 CPU3=64.8 CPU2=64.5 skin=49.333 
+wall=596

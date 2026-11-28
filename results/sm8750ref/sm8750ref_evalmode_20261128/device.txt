@@ -1,0 +1,10 @@
+ro.product.manufacturer=QUALCOMM
+ro.product.brand=qti
+ro.product.model=Sun for arm64
+ro.product.device=sun
+ro.soc.manufacturer=QTI
+ro.soc.model=SM8750
+ro.board.platform=sun
+ro.build.version.release=16
+ro.build.fingerprint=qti/sun/sun:16/BQ2A.260305.002-BP2A.250705.008/eng.lnxbui:userdebug/test-keys
+MemTotal:       15519768 kB

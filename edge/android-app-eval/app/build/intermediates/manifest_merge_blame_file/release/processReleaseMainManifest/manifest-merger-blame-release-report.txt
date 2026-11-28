@@ -1,0 +1,73 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="vn.cabin.translate"
+4    android:versionCode="3"
+5    android:versionName="1.2-eval" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+11-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:3:5-71
+11-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:3:22-68
+12    <!-- loopback HTTP to the on-device engine only; no network access is used at runtime -->
+13    <uses-permission android:name="android.permission.INTERNET" />
+13-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:5:5-67
+13-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:5:22-64
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:6:5-79
+14-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:6:22-76
+15    <!-- models (2.9 GB) live in shared storage: /sdcard/CabinTranslation/models -->
+16    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+16-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:8:5-82
+16-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:8:22-79
+17    <uses-permission
+17-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:9:5-107
+18        android:name="android.permission.READ_EXTERNAL_STORAGE"
+18-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:9:22-77
+19        android:maxSdkVersion="32" />
+19-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:9:78-104
+20    <!-- eval mode: keep the CPU running through a long unattended test run -->
+21    <uses-permission android:name="android.permission.WAKE_LOCK" />
+21-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:11:5-68
+21-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:11:22-65
+22
+23    <application
+23-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:12:5-29:19
+24        android:extractNativeLibs="true"
+24-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:15:9-41
+25        android:icon="@drawable/ic_launcher"
+25-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:14:9-45
+26        android:label="CabinTranslation"
+26-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:13:9-41
+27        android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
+27-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:17:9-71
+28        android:usesCleartextTraffic="true" >
+28-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:16:9-44
+29        <activity
+29-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:18:9-28:20
+30            android:name="vn.cabin.translate.MainActivity"
+30-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:19:13-41
+31            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|locale|layoutDirection|fontScale"
+31-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:23:13-174
+32            android:exported="true"
+32-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:21:13-36
+33            android:launchMode="singleTop"
+33-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:20:13-43
+34            android:screenOrientation="landscape" >
+34-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:22:13-50
+35            <intent-filter>
+35-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:24:13-27:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:25:17-69
+36-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:25:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:26:17-77
+38-->/Users/ngocmx/CabinTranslation/edge/android-app-eval/app/src/main/AndroidManifest.xml:26:27-74
+39            </intent-filter>
+40        </activity>
+41    </application>
+42
+43</manifest>
